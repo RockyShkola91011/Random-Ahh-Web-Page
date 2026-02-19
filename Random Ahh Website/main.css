@@ -1,0 +1,16 @@
+
+
+body {
+  background-image: url("images/Flag_of_Russia.svg");
+}
+
+body {
+  color: rgb(8, 255, 8);
+}
+
+a {
+  color: red; /* Changes all link colors */
+}
+a:visited {
+  color: rgb(255, 251, 7); /* Changes visited link colors */
+}
